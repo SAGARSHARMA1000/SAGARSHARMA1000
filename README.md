@@ -1,5 +1,7 @@
 <div align="center">
+<img src="./assets/banner.png" width="100%" alt="Sagar Sharma - Software Engineer Banner" />
 
+<br/>
 # Hi 👋, I'm Sagar Sharma
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C853&center=true&vCenter=true&random=false&width=700&lines=Full+Stack+Developer;MERN+Developer;Building+Scalable+Applications;Open+Source+Enthusiast;Always+Learning+New+Technologies" />
