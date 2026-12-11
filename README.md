@@ -15,6 +15,7 @@
 </p> -->
 
 ### 🚀 Turning Ideas into Scalable Software Solutions
+# <span style="color:#38BDF8;">Hi 👋, I'm Sagar Sharma</span>
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=700&lines=Software+Engineer;Full+Stack+Developer;MERN+Stack+Developer;Building+Scalable+Applications;Turning+Ideas+Into+Code;Always+Learning+%26+Growing" />
 
