@@ -2,7 +2,7 @@
 <img src="./assets/banner.png" width="100%" alt="Sagar Sharma - Software Engineer Banner" />
 
 <br/>
-//# Hi 👋, I'm Sagar Sharma
+# <span style="color:#38BDF8;">Hi 👋, I'm Sagar Sharma</span>
 
 <!-- <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C853&center=true&vCenter=true&random=false&width=700&lines=Full+Stack+Developer;MERN+Developer;Building+Scalable+Applications;Open+Source+Enthusiast;Always+Learning+New+Technologies" />
 <br> -->
@@ -14,8 +14,7 @@
   <img src="https://img.shields.io/badge/Problem-Solver-red?style=for-the-badge" />
 </p> -->
 
-//### 🚀 Turning Ideas into Scalable Software Solutions
-# <span style="color:#38BDF8;">Hi 👋, I'm Sagar Sharma</span>
+### 🚀 Turning Ideas into Scalable Software Solutions
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=700&lines=Software+Engineer;Full+Stack+Developer;MERN+Stack+Developer;Building+Scalable+Applications;Turning+Ideas+Into+Code;Always+Learning+%26+Growing" />
 
