@@ -2,19 +2,37 @@
 <img src="./assets/banner.png" width="100%" alt="Sagar Sharma - Software Engineer Banner" />
 
 <br/>
-# Hi 👋, I'm Sagar Sharma
+//# Hi 👋, I'm Sagar Sharma
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C853&center=true&vCenter=true&random=false&width=700&lines=Full+Stack+Developer;MERN+Developer;Building+Scalable+Applications;Open+Source+Enthusiast;Always+Learning+New+Technologies" />
-<br>
+<!-- <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C853&center=true&vCenter=true&random=false&width=700&lines=Full+Stack+Developer;MERN+Developer;Building+Scalable+Applications;Open+Source+Enthusiast;Always+Learning+New+Technologies" />
+<br> -->
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://img.shields.io/badge/React-Lover-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/REST-API-009688?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Problem-Solver-red?style=for-the-badge" />
+</p> -->
+
+//### 🚀 Turning Ideas into Scalable Software Solutions
+# <span style="color:#38BDF8;">Hi 👋, I'm Sagar Sharma</span>
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=700&lines=Software+Engineer;Full+Stack+Developer;MERN+Stack+Developer;Building+Scalable+Applications;Turning+Ideas+Into+Code;Always+Learning+%26+Growing" />
+
+<br/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-Developer-0B1B3A?style=for-the-badge&logo=react&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Node.js-Backend-0B1B3A?style=for-the-badge&logo=nodedotjs&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/REST-API-0B1B3A?style=for-the-badge&logo=fastapi&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Problem-Solver-0B1B3A?style=for-the-badge&logo=leetcode&logoColor=FACC15" />
+  <img src="https://img.shields.io/badge/Java-Developer-0B1B3A?style=for-the-badge&logo=openjdk&logoColor=FACC15" />
 </p>
 
-### 🚀 Turning Ideas into Scalable Software Solutions
+<br/>
+
+**<span style="color:#38BDF8;">Build</span> • Learn • Grow 🚀**
+
 
 </div>
 
